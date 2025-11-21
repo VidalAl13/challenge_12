@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Image Gallery Slideshow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="mySlides">
+    <div class="numbertext">1 / 6</div>
+    <img src="gym1.jpg" alt="The Woods - Wide">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">2 / 6</div>
+    <img src="gym2.jpg" alt="Cinque Terre - Wide">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">3 / 6</div>
+    <img src="gym3.jpg" alt="Mountains - Wide">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">4 / 6</div>
+    <img src="gym4.jpg" alt="Northern Lights - Wide">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">5 / 6</div>
+    <img src="gym5.jpg" alt="Nature - Wide">
+  </div>
+
+  <div class="mySlides">
+    <div class="numbertext">6 / 6</div>
+    <img src="gym6.jpg" alt="Snow - Wide">
+  </div>
+
+  <!-- Next/Prev buttons -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+  <!-- Caption -->
+  <div class="caption-container">
+    <p id="caption"></p>
+  </div>
+
+  <!-- Thumbnails -->
+  <div class="row">
+    <div class="column">
+      <img class="demo cursor" src="gym1.jpg" onclick="currentSlide(1)" alt="Lift">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gym2.jpg" onclick="currentSlide(2)" alt="Endurance">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gym3.jpg" onclick="currentSlide(3)" alt="Weighs">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gym4.jpg" onclick="currentSlide(4)" alt="Improvement">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gym5.jpg" onclick="currentSlide(5)" alt="Selection">
+    </div>
+    <div class="column">
+      <img class="demo cursor" src="gym6.jpg" onclick="currentSlide(6)" alt="Dedication">
+    </div>
+  </div>
+
+</div>
+
+<script src="challenge_12.js"></script>
+</body>
+</html>

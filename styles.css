@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+}
+
+/* Whole page */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f5f5f5;
+}
+
+/* Center the gallery and make it a reasonable size */
+.container {
+  position: relative;         
+  max-width: 650px;           
+  margin: 40px auto;          
+  background: #fff;
+  padding: 10px 10px 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+/* Hide slides by default */
+.mySlides {
+  display: none;
+}
+
+/* Main slideshow image */
+.mySlides img {
+  width: 100%;
+  max-height: 280px;          
+  object-fit: cover;          
+  border-radius: 6px;
+}
+
+
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(0,0,0,0.4);
+  border-radius: 4px;
+}
+
+
+.prev,
+.next {
+  cursor: pointer;
+  position: absolute;
+  top: 45%;
+  width: auto;
+  padding: 10px 14px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  border-radius: 0 3px 3px 0;
+  user-select: none;
+  -webkit-user-select: none;
+  background: rgba(0,0,0,0.4);
+}
+
+.next {
+  right: 0;
+  border-radius: 3px 0 0 3px;
+}
+
+.prev:hover,
+.next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+
+.caption-container {
+  text-align: center;
+  background-color: #222;
+  padding: 8px 12px;
+  color: white;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.row {
+  margin-top: 10px;
+}
+
+
+.column {
+  float: left;
+  width: 16.66%;    
+  padding: 2px;
+}
+
+.column img,
+.demo {
+  width: 100%;
+  height: 60px;     
+  object-fit: cover;
+  display: block;
+}
+
+.cursor {
+  cursor: pointer;
+}
+
+.demo {
+  opacity: 0.6;
+}
+
+.active,
+.demo:hover {
+  opacity: 1;
+}
